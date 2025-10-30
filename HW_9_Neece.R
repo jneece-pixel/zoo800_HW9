@@ -1,6 +1,5 @@
 #### Week 9 Homework: Probability and Distributions #####
 library(tidyverse)
-library(Rlab)
 
 ## Objective 1 ##
 
